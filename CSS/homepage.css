@@ -20,9 +20,6 @@ body {
     width: 650px;
     height: 450px;
     background: linear-gradient(to bottom, #b00000, #750000, #080000);
-    border: 2px solid #555;
-    outline: 2px solid #1684c5;
-    outline-offset: 3px;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -37,7 +34,6 @@ h1 {
 .press-button {
     color: white;
     font-size: 23px;
-    border: 2px solid #1684c5;
     padding: 5px;
     animation: piscar 1s infinite;
 }
