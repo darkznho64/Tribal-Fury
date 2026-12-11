@@ -1,0 +1,49 @@
+@font-face {
+    font-family: 'MK2';
+    src: url('../fonts/mk2.ttf') format('truetype');
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #171717;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.menu{
+    font-family: 'Mk2', sans-serif;
+    width: 650px;
+    height: 450px;
+    background: linear-gradient(to bottom, #940808, #7B6969);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 65px;
+}
+h1{
+    color: white;
+    font-size: 48px;
+}
+.single-match{
+    font-family: 'Mk2', sans-serif;
+    color: white;
+    background: none;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+    padding: 0;
+}
+.tournament{
+    font-family: 'Mk2', sans-serif;
+    color:white;
+    background: none;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+    padding: 0;
+}
